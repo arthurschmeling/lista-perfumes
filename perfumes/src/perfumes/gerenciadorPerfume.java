@@ -1,4 +1,3 @@
-
 package perfumes;
 
 import java.util.ArrayList;
@@ -47,23 +46,13 @@ public class gerenciadorPerfume {
         }
     }
 
+   
     public void ordenarLista(){
         if(listaPerfume.isEmpty()){
             System.out.println("a lista esta vazia");
         }else{
-            ArrayList<String> copia = new ArrayList<>(listaPerfume);
-
-            System.out.println("lista original:");
-            for(int i=0; i<copia.size(); i++){
-                System.out.println("-" + copia.get(i));
-            }
-
             java.util.Collections.sort(listaPerfume);
-
-            System.out.println("lista ordenada:");
-            for(int i=0; i<listaPerfume.size(); i++){
-                System.out.println("-" + listaPerfume.get(i));
-            }
+            System.out.println("lista ordenada com sucesso");
         }
     }
 
@@ -74,5 +63,9 @@ public class gerenciadorPerfume {
 
     public int contar(){
         return listaPerfume.size();
+    }
+
+    public ArrayList<String> getLista(){
+        return listaPerfume;
     }
 }
